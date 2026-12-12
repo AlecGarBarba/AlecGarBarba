@@ -5,17 +5,17 @@
 
 ---
 
-- Engineering manager first, engineer always
-- Agentic development, Spec Driven Development, human-in-the-loop — AI does most of the work, I make sure it does the right things.
+- Engineering through the lens of someone who just loves arts and cares for people. 
+- Agentic development, Spec Driven Development, human-in-the-loop / human on the loop but always strong engineering principles to build stuff people really want to use. 
 - Quality-obsessed — BDD philosophy, tests as design AND documentation, observability as a habit
-- Built Growthfactor — a platform around the idea that if you grow your people, everyone wins
+- Built Growthfactor — a platform around the idea that if you grow your people, your company will not only be more succesful, it will be a place everyone wants to work in. Built it cause I believe life's too short to be miserable at work. 
 
 ---
 
 ## Currently
 
 - 🎯 Leading engineering teams with empathy and badly-timed jokes
-- 🤖 Agentic workflows, observability, and making working with AI as ethically as the world allows me to
+- 🤖 Agentic workflows, observability, and making working with AI as ethically as the world allows me to. Still trying to figure that part out 
 - 🌎 Working with distributed teams across the Americas
 
 ---
@@ -87,7 +87,3 @@ Helps companies evaluate their teams objectively and invest in the right growth 
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlecGarBarba&theme=tokyo-night" alt="AlecGarBarba's GitHub activity graph" />
-</p>
