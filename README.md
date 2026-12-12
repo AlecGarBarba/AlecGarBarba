@@ -22,41 +22,43 @@
 
 ## Stack
 
-<table><tr>
-<td valign="top" width="33%">
+<table width="100%">
+<tr>
+<td valign="top" align="center" width="33%">
 
-### Languages & Frameworks
+### Languages
 
-<div align="center">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="55" />
-</div>
+<img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="48" />
+<br/><br/>
+<img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="48" />
 
-</td><td valign="top" width="33%">
+</td>
+<td valign="top" align="center" width="33%">
 
-### Data & Systems
+### Data
 
-<div align="center">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="55" />
-</div>
+<img src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="48" />
+<br/><br/>
+<img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="48" />
 
-</td><td valign="top" width="33%">
+</td>
+<td valign="top" align="center" width="33%">
 
-### Cloud & Infrastructure
+### Cloud & Infra
 
-<div align="center">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="55" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="55" />
-</div>
+<img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="48" />
+<br/><br/>
+<img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="48" />&nbsp;&nbsp;
+<img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="48" />
 
-</td></tr></table>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
@@ -85,7 +87,7 @@ Event-driven async clearing architecture exploring distributed reliability, idem
 ### [Tweak](https://tweaksports.com/)
 
 An experiment built completely end-to-end AI-native—zero hand-written lines of code, backed by a disciplined spec-to-production engineering pipeline.  
-**Spec-Driven Development · Agentic Workflows · E2E AI-Native**
+**TypeScript · PostgreSQL · Grafana · PostHog · Linear · E2E AI-Native Pipeline**
 
 ---
 
