@@ -22,43 +22,23 @@
 
 ## Stack
 
-<table width="100%">
-<tr>
-<td valign="top" align="center" width="33%">
+<p align="center">
+  <img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" />
+</p>
 
-### Languages
-
-<img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="48" />
-<br/><br/>
-<img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="48" />
-
-</td>
-<td valign="top" align="center" width="33%">
-
-### Data
-
-<img src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="48" />
-<br/><br/>
-<img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="48" />
-
-</td>
-<td valign="top" align="center" width="33%">
-
-### Cloud & Infra
-
-<img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="48" />
-<br/><br/>
-<img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="48" />&nbsp;&nbsp;
-<img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="48" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" />&nbsp;&nbsp;&nbsp;
+  <img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
@@ -67,6 +47,7 @@
   <img src="https://img.shields.io/badge/Terraform-7B42BC.svg?style=for-the-badge&logo=terraform&logoColor=white" />
   <img src="https://img.shields.io/badge/Datadog-632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude%20CLI-CC785C.svg?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
 ---
