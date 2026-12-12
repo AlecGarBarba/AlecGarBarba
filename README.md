@@ -82,7 +82,7 @@ Helps companies evaluate their teams objectively and invest in the right growth 
 Event-driven async clearing architecture exploring distributed reliability, idempotency, and observability.  
 **SQS · PostgreSQL · Prometheus · Grafana**
 
-### Tweak
+### [Tweak](https://tweaksports.com/)
 
 An experiment built completely end-to-end AI-native—zero hand-written lines of code, backed by a disciplined spec-to-production engineering pipeline.  
 **Spec-Driven Development · Agentic Workflows · E2E AI-Native**
