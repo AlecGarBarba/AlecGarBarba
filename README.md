@@ -82,10 +82,10 @@ Helps companies evaluate their teams objectively and invest in the right growth 
 Event-driven async clearing architecture exploring distributed reliability, idempotency, and observability.  
 **SQS · PostgreSQL · Prometheus · Grafana**
 
-### [Go Rate Limiter](https://github.com/AlecGarBarba/go-rate-limiter)
+### Tweak
 
-Horizontally scalable rate limiter built in Go using Redis, structured around distributed system design patterns.  
-**Go · Redis · System Design**
+An experiment built completely end-to-end AI-native—zero hand-written lines of code, backed by a disciplined spec-to-production engineering pipeline.  
+**Spec-Driven Development · Agentic Workflows · E2E AI-Native**
 
 ---
 
