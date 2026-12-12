@@ -87,7 +87,7 @@ Event-driven async clearing architecture exploring distributed reliability, idem
 ### [Tweak](https://tweaksports.com/)
 
 An experiment built completely end-to-end AI-native—zero hand-written lines of code, backed by a disciplined spec-to-production engineering pipeline.  
-**Spec-Driven Development · Agentic Workflows · E2E AI-Native**
+**TypeScript · PostgreSQL · Grafana · PostHog · Linear · E2E AI-Native Pipeline**
 
 ---
 
